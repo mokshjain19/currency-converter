@@ -1,0 +1,15 @@
+# Compiled output
+out/
+*.class
+/CurrencyConverter.jar
+
+# Runtime cache & history
+data/
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
